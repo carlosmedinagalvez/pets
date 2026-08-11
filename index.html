@@ -9,26 +9,5 @@
   <body>
       <div id="root"></div>
       <script type="module" src="/src/main.tsx"></script>
-      <script>
-          {
-              const imagenes = document.querySelectorAll('.imagen');
-              console.log("img#" + imagenes.length);
-              let index = 0;
-              function mostrarImagen() {
-                  imagenes.forEach(imagen => imagen.classList.remove('.imagen'));
-                  imagenes[index].classList.add('activo')
-              }
-              function siguienteImagen() {
-                  index++
-                  if (index >= imagenes.length) {
-                      index = 0;
-                  }
-                  mostrarImagen();
-                  console.log("--------------------");
-              }
-              setInterval(siguienteImagen(), 1000)
-
-          }
-      </script>
   </body>
 </html>
